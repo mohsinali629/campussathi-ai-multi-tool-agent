@@ -1,4 +1,6 @@
 # CampusSathi AI — Safe Multi-Tool AI Agent
+[VISIT: GitHub URL](https://github.com/mohsinali629/campussathi-ai-multi-tool-agent)
+
 ![Ui Preview](ui_preview.png)
 An original university student-support agent that answers support questions,
 selects suitable tools, handles failures and stops safely. It uses synthetic
