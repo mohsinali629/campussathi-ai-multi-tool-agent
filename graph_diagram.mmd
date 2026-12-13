@@ -1,0 +1,26 @@
+---
+config:
+  flowchart:
+    curve: linear
+---
+graph TD;
+	__start__([<p>__start__</p>]):::first
+	guardrail(guardrail)
+	agent(agent)
+	tools(tools)
+	prepare_fallback(prepare_fallback)
+	fallback(fallback)
+	__end__([<p>__end__</p>]):::last
+	__start__ --> guardrail;
+	agent -.-> __end__;
+	agent -. &nbsp;fallback&nbsp; .-> prepare_fallback;
+	agent -.-> tools;
+	guardrail -.-> agent;
+	guardrail -.-> fallback;
+	prepare_fallback --> fallback;
+	tools -.-> agent;
+	tools -. &nbsp;fallback&nbsp; .-> prepare_fallback;
+	fallback --> __end__;
+	classDef default fill:#f2f0ff,line-height:1.2
+	classDef first fill-opacity:0
+	classDef last fill:#bfb6fc
